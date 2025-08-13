@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>User Registration</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #f1f1f1; display: flex; justify-content: center; padding: 40px; margin:0; }
+    .container { background: white; padding: 20px; border-radius: 6px; width: 100%; max-width: 400px; }
+    input[type=text], input[type=email], input[type=password], input[type=date], select, textarea {
+      width: 100%; padding: 12px; margin: 8px 0; border: 1px solid #ccc; background: #f9f9f9; }
+    input:focus, textarea:focus { background-color: #ddd; outline: none; }
+    label { font-weight: bold; }
+    .gender, .hobbies { margin-bottom: 12px; }
+    .hobbies input { margin-right: 6px; }
+    .registerbtn {
+      background-color: #04AA6D; color: white; padding: 14px 20px; border: none;
+      cursor: pointer; width: 100%; opacity: 0.9; margin-top: 10px;
+    }
+    .registerbtn:hover { opacity: 1; }
+    a { color: dodgerblue; }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h2 style="color:blue;">User Registration Form</h2>
+  <form id="regForm">
+
+    <label for="fullname">Full Name</label>
+    <input type="text" id="fullname" name="fullname" placeholder="Your full name" required>
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" placeholder="example@domain.com" required>
+
+    <label for="password">Password</label>
+    <input type="password" id="password" name="password" placeholder="Enter a password" required>
+
+    <label for="confirmPassword">Confirm Password</label>
+    <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Re-enter password" required>
+
+    <div class="gender">
+      <label>Gender</label><br>
+      <input type="radio" id="male" name="gender" value="male" required> <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="female"> <label for="female">Female</label>
+      <input type="radio" id="other" name="gender" value="other"> <label for="other">Other</label>
+    </div>
+
+    <div class="hobbies">
+      <label>Hobbies</label><br>
+      <input type="checkbox" id="hobby1" name="hobbies" value="reading"> <label for="hobby1">Reading</label>
+      <input type="checkbox" id="hobby2" name="hobbies" value="music"> <label for="hobby2">Music</label>
+      <input type="checkbox" id="hobby3" name="hobbies" value="sports"> <label for="hobby3">Sports</label>
+      <input type="checkbox" id="hobby4" name="hobbies" value="others"> <label for="hobby3">others</label>
+    </div>
+
+    <label for="dob">Date of Birth</label>
+    <input type="date" id="dob" name="dob" required>
+
+    <label for="profilePic">Profile Picture Upload</label>
+    <input type="file" id="profilePic" name="profilePic" accept="image/*">
+
+    <label for="country">Country</label>
+    <select id="country" name="country" required>
+      <option value="">--Select Country--</option>
+      <option>India</option>
+      <option>United States</option>
+      <option>United Kingdom</option>
+      <option>Australia</option>
+      <option>Other</option>
+    </select>
+
+    <button type="submit" class="registerbtn">Submit</button>
+  </form>
+<div class="signin-link">
+     Already have an account? <a href="C:\Users\hp\Documents\login.html">Click here</a>
+  </div>
+</div>
+
+
+</body>
+</html>
+
